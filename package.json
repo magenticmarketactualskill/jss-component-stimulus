@@ -1,0 +1,67 @@
+{
+  "name": "jss-component-stimulus",
+  "version": "1.0.0",
+  "description": "A Stimulus controller that integrates JSS, JssStore, and JssJurisCrudComponent with SHACL validation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "prepublishOnly": "yarn build",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "stimulus",
+    "jss",
+    "shacl",
+    "crud",
+    "typescript",
+    "reactive",
+    "validation",
+    "state-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@hotwired/stimulus": "^3.0.0",
+    "jss": "^1.0.0",
+    "jss-juris-crud-component": "^1.0.0",
+    "jss-store": "^1.0.0"
+  },
+  "devDependencies": {
+    "@hotwired/stimulus": "^3.2.2",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.19",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "prettier": "^3.2.5",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "yarn": ">=1.22.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/jss-component-stimulus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/jss-component-stimulus/issues"
+  },
+  "homepage": "https://github.com/yourusername/jss-component-stimulus#readme"
+}
